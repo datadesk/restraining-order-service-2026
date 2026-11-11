@@ -1,0 +1,63 @@
+{
+ "model": "google/gemini-3-flash-preview",
+ "source_file": "2018_Restraining_Order_Data_PRA25-1831ST.pdf",
+ "pdf_page": 376,
+ "layout": "annual",
+ "rows": [
+  {
+   "received_year": "2018",
+   "court": "Whittier Superior Court (Los Angeles County)",
+   "court_case_number": "18WHRO00748",
+   "sheriff_branch": "NORWALK",
+   "status": "Cancelled",
+   "reason_not_served": "PROTECTED PARTY [REDACTED] CAME IN OFFICE TO CANCEL SERVICE",
+   "dwell_time": "1",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2018",
+   "court": "Whittier Superior Court (Los Angeles County)",
+   "court_case_number": "18WHRO00868",
+   "sheriff_branch": "NORWALK",
+   "status": "Cancelled",
+   "reason_not_served": "PER PROTECTED PARTY [REDACTED] REQUESTING TO CANCEL SERVICE",
+   "dwell_time": "4",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2018",
+   "court": "Whittier Superior Court (Los Angeles County)",
+   "court_case_number": "18WHRO00964",
+   "sheriff_branch": "NORWALK",
+   "status": "Cancelled",
+   "reason_not_served": "PER PLTF. CANCEL PROCESS. TRYING TO WORK IT OUT.",
+   "dwell_time": "3",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2018",
+   "court": "Whittier Superior Court (Los Angeles County)",
+   "court_case_number": "18WHRO01244",
+   "sheriff_branch": "NORWALK",
+   "status": "Cancelled",
+   "reason_not_served": "CANCELED BY PROTECTED PARTY [REDACTED]",
+   "dwell_time": "2",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2018",
+   "court": "Whittier Superior Court (Los Angeles County)",
+   "court_case_number": "18WHRO01533",
+   "sheriff_branch": "NORWALK",
+   "status": "Cancelled",
+   "reason_not_served": "PLTF.CAM INTO SHERIFF'S OFFICE TO CANCEL SERVICE OF RESTRAINING ORDER",
+   "dwell_time": "1",
+   "sex": null,
+   "race": null
+  }
+ ]
+}

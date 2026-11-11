@@ -1,0 +1,283 @@
+{
+ "model": "google/gemini-3-flash-preview",
+ "source_file": "2019_Restraining_Order_Data_PRA25-1831ST.pdf",
+ "pdf_page": 313,
+ "layout": "annual",
+ "rows": [
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRFL01264",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "CONTACTED DEFT'S [REDACTED] STATED DEFT DOES NOT LIVE AT LOC. UNABLE TO LOCATE/SERVE DEFT.",
+   "dwell_time": "3",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRPT00155",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER [REDACTED] AT LOCATION DEFENDANT NOT WORKING IS AWAY AT SUMMERCAMP PROGRAM.POSSIBLY MAY RETURN IN SEVERAL WEEKS.",
+   "dwell_time": "6",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00006",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "LOCATION HAS MULTIPLE UNITS. SPECIFIC UNIT FOR DEFENDANT NOT SPECIFIED ON INSTRUCTION SHEET.",
+   "dwell_time": "2",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00009",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER DEFENDANTS [REDACTED],[REDACTED],DUE TO [REDACTED] DEFENDANT WILL NOT BE ABLE TO COMPREHEND SITUATION OF RESTRAINING ORDER.",
+   "dwell_time": "1",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00026",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DOOR,NOANSWER WAITED SEVERAL MINUTES OUTSIDE OF LOCATION NO ONE CAME TO DOOR.",
+   "dwell_time": "14",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00032",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER DEFENDANTS [REDACTED],[REDACTED],DEFENDANT NOT LIVING AT LOCATION.",
+   "dwell_time": "6",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00033",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER DEFENDANTS [REDACTED],[REDACTED],DEFENDANT IS LIVING AT THE LOCATION IS STAYING WITH FATHER.",
+   "dwell_time": "12",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00045",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DOOR NO ANSWER. FRONT WINDOW OPEN. NUMEROUS ATTEMPTS MADE TO SERVE IN THE PAST.",
+   "dwell_time": "16",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00045",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER DEFENDANTS [REDACTED] DEFENDANT NOT HOME.UNKNOWN WHEN HE WILL RETURN.",
+   "dwell_time": "12",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00047",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER DEFENDANTS [REDACTED],[REDACTED],DEFENDANT DOES NOT LIVE AT THE LOCATION.",
+   "dwell_time": "1",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00048",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DOOR SEVERAL TIMES, NO ANSWER.NUMEROUS ATTEMPTS MADE TO SERVE.",
+   "dwell_time": "10",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00054",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER [REDACTED], DEFT'S [REDACTED] DEFT.DOESN'T LIVE HERE. HE LIVES IN WILMINGTON. HE MOVED OUT ABOUT ONE YEAR. DOESN'T KNOW WHEN HE WILL VISIT.",
+   "dwell_time": "4",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00077",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "GATE LOCKED,CALLED PLAINTIFF BY PHONE, TO GRANT ACCESS INSIDE.PLANITIFF S TATED SHE WAS NOT HOME.UNABLE TO ENTER LOCATION.",
+   "dwell_time": "10",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00116",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER EMPLOYEE AT BUSINESS,[REDACTED],DEFENDANT DOES NOT LIVE AT THE LOCATION.",
+   "dwell_time": "9",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00120",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "RANG DOORBELL WITH CAMERA AND KNOCKED ON DOOR,NO ANSWER.NUMEROUS ATTEMPTS MADE TO SERVE DEFENDANT.",
+   "dwell_time": "29",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00120",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "CONTACTED PLAINTIFF WHO PROVIDED SECURITY CODE. RANG DOORBELL AND KNOCKED ON DEFENDANTS DOOR BUT NO ANSWER. NUMEROUS ATTEMPTS MADE TO SERVE.",
+   "dwell_time": "9",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00123",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DOOR NO ANSWER.LIGHT ON INSIDE THE LOCATION.NUMEROUS ATTEMPTS MADE TO SERVE.",
+   "dwell_time": "8",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00136",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DEFENDANTS BEDROOM DOOR.I IDENTIFIED SELF.DEFENDANT REFUSED TO OPEN DOOR.WALKING HEARD INSIDE.DEFENDANT EVADING SERVICE.",
+   "dwell_time": "9",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00143",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED SEVERAL TIMES, NO ANSWER.MAY BE EVADING.",
+   "dwell_time": "2",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00143",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON THE DOOR NO ANSWER. I COULD SEE LIGHTS ON INSIDE THE APARTMENT. MORE THAN SEVERAL TIMES HAVE BEEN ATTEMPTED TO SERVE.",
+   "dwell_time": "8",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00143",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "NO ANSWER AT THE DOOR.DEFENDANT MAY BE EVADING. DOGS BARKING. I TRIED TO SERVE MORE THAN SEVERAL TIMES.",
+   "dwell_time": "15",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00155",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "SECURITY DOOR LOCKED.CODE NOT WORKING.ATTEMPTED TO CONTACT MNGR,NO ANSWER.WAITED FOR TENANT TO COME OUT FOR ACCESS INSIDE,UNSUCCESFUL.",
+   "dwell_time": "4",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00155",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON APARTMENT DOOR, NO ANSWER.NUMEROUS ATTEMPTS MADE TO SERVE.",
+   "dwell_time": "14",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00180",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "PER RESIDENT [REDACTED] AT LOCATION,DEFENDANT NOT HOME AT WORK,UNKNOWN WHEN SHE WILL RETURN.NUMEROUS ATTEMPTS MADE TO SERVE.",
+   "dwell_time": "17",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Torrance Superior Court (Los Angeles County)",
+   "court_case_number": "19TRRO00185",
+   "sheriff_branch": "TORRANCE",
+   "status": "Not found",
+   "reason_not_served": "KNOCKED ON DOOR NO ANSWER. NUMEROUS ATTEMPTS MADE TO SERVE IN THE PAST.",
+   "dwell_time": "13",
+   "sex": null,
+   "race": null
+  }
+ ]
+}

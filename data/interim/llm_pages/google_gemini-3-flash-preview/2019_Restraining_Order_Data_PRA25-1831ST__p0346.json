@@ -1,0 +1,283 @@
+{
+ "model": "google/gemini-3-flash-preview",
+ "source_file": "2019_Restraining_Order_Data_PRA25-1831ST.pdf",
+ "pdf_page": 346,
+ "layout": "annual",
+ "rows": [
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "18STRO06061",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "DEFT EVADING LAW ENFORCEMENT. PER [REDACTED] (DEFTS [REDACTED] DEFT IS INSIDE HOUS E. [REDACTED] SAID DEFTS [REDACTED] )PASSED AWAY.DEFT LIES THAT HE IS HIM",
+   "dwell_time": "5",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STFL10797",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT FRONT LOCKED GATE. UNABLE TO SERVE DEFT PRIOR TO EXPIRATION DATE.BLACK HONDA PARKED IN DRIVEWAY. CALLED ATTRNYS OFFICE. NO RTRN CALL.",
+   "dwell_time": "11",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STFL10797",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PARTY COULD NOT BE SERVED WITHIN THE PRESCRIBED TIME BEFORE THE HEARING DATE.",
+   "dwell_time": "195",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STPT02848",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT LOCATION.SEVERAL ATTEMPTS MADE AT DIFFERENT HOURS OF DAY. UNABLE TO SERVE. NOTIFIED PLTF OF ATTEMPTS.",
+   "dwell_time": "7",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STPT03060",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "CONT SEVERAL EMPL AT LOCATION WHO ADVISED DEFT TO MEET ME AT HOTEL LOBBY. DEFT DID NOT RESPOND. WAITED 15 MINS. EVADING LAW ENFORCEMENT.",
+   "dwell_time": "6",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STPT03361",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "DEFT EVADING LAW ENFORCEMENT. INDIVIDUALS LOOKING OUT WINDOW AT ME AND REFUSING TO ANSWER DOOR.",
+   "dwell_time": "4",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO02812",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT CALL OUT. LARGE DOG (ROTT) IN YARD. SHORT DATED PROCESS.",
+   "dwell_time": "2",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO03730",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. LIGHT ON AND MUSIC PLAYING INSIDE. DEFT POSSIBLY EVADI NG LAW ENFORCEMENT.",
+   "dwell_time": "22",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO04379",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PER [REDACTED] DEFT WAS ARRESTED DURING THE WEEKEND",
+   "dwell_time": "7",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO04554",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. NEIGHBOR SAID DEFT GETS HOME LATE IN AFTERNOON. UNABLE TO DO NIGHT HIT. SEVERAL ATTEMPTS MADE.",
+   "dwell_time": "8",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO04632",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. PER [REDACTED] DEFTS [REDACTED] WILL NOT BE HOME UNTILL LATE EVENING. [REDACTED] BELIEVES THAT DEFT NO LONGER LIVES THERE. NOT SEEN",
+   "dwell_time": "11",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO04709",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. UNABLE TO SERVE DUE TO EXPIRATION DATE. DEFT ALSO APPEARS TO BE EVADING LAW ENFORCEMENT SERVICE. MULTIPLE ATTEMPTS MADE OVER SE",
+   "dwell_time": "8",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO04711",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PER NEIGHBOR, DEFT MOVED OUT A WEEK AGO.",
+   "dwell_time": "7",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO05115",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PER [REDACTED] DEFT NOT AT LOCATION THEN STATED DEFT DOES NOT LIVE THERE. VEHIC LE BELONGING TO DEFT PARKED IN DRIVEWAY. DEFT EVADING LAW ENFORCEMENT.",
+   "dwell_time": "3",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO05550",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. NEIGHBOR SAID PEOPLE ARE INSIDE LOCATION. UNABLE TO SERVE. DEFT POSSIBLY EVADING LAW ENFORCEMENT.",
+   "dwell_time": "9",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO06904",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ASWER AT DOOR. UNABLE TO MAKE CONTACT PRIOR TO EXPIRATION DATE. SEVERAL ATTEMPTS MADE.",
+   "dwell_time": "16",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO07183",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "ADMITTED TO HOSPITAL FOR SURGERY ON 10-18-19 PER [REDACTED] WILL NOT BE DISCHARGED PRIOR TO EXPIRATION DATE. UNABLE TO SERVE.",
+   "dwell_time": "6",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO07303",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "MALE IN FRONT YARD IGNORED ME AND WALKED AWAY AS I APPROACHED. ANOTHER MALE INSIDE LOCATION DUCKED INSIDE WHEN I KNOCKED. EVADING LAW ENFORCEMENT.",
+   "dwell_time": "2",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO07538",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "DEFT POSSIBLY EVADING. UNCOOPERATIVE MALE AT LOCATION REFUSING TO PROVIDE INFORMATION. MALE IS POSSIBLY DEFT.",
+   "dwell_time": "6",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO07723",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. DOGS BARKING INSIDE. MALE HEARD INSIDE LOCATION TELLING DOGS TO STOP BARKING. CONTINUED KNOCKING. DEFT EVADING LAW ENFORCEMENT.",
+   "dwell_time": "5",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO07961",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "UNABLE TO SERVE PRIOR TO EXPIRATION DATE. SEVERAL ATTEMPTS MADE.",
+   "dwell_time": "17",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO08720",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "NO ANSWER AT DOOR. PER NEIGHBOR, DEFT IS HOME. POSSIBLY EVADING LAW ENFORCEMENT. SECURITY CAMERAS AT LOCATION. UNABLE TO SERVE PRIOR TO EXP DATE.",
+   "dwell_time": "10",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STRO08778",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PER [REDACTED] DEFT NOT AT LOCATION. UNABLE TO SERVE PRIOR TO EXPIRATION DATE.",
+   "dwell_time": "10",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "BF050400",
+   "sheriff_branch": "EAST LOS ANGELES",
+   "status": "No service",
+   "reason_not_served": "PER ELDERLY FEMALE AT LOCATION, RESPONDANT NOT AT LOCATION.",
+   "dwell_time": "7",
+   "sex": null,
+   "race": null
+  },
+  {
+   "received_year": "2019",
+   "court": "Los Angeles Superior Court Mosk Courthouse (Los Angeles County)",
+   "court_case_number": "19STFL08679",
+   "sheriff_branch": "INGLEWOOD",
+   "status": "No service",
+   "reason_not_served": "PER PLAINTIFF DEFENDANT HAS NOT BEEN AT LOCATION IN 2 WEEKS",
+   "dwell_time": "7",
+   "sex": null,
+   "race": null
+  }
+ ]
+}
