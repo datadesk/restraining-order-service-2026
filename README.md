@@ -30,8 +30,11 @@ Run the `extract-lasd-service-requests.ipynb` notebook to extract LASD data from
 
 The `analyze-lasd-service-requests.ipynb` notebook does some light cleaning of inconsistent values as well as some grouping and summarizing by year, status, and branch. The grouped data is saved in the `data/processed` folder.
 
-## Future updates
+## Other counties
 
-We are expecting to receive additional data from the San Diego County Sheriff's Office. When this request is fulfilled, we will update this repository. The following counties said they did not have responsive data:
+The data and notebooks used for analysis of Orange County and San Diego County service requests are included. The Alameda County and Sacramento County Sheriff's Departments provided overall counts by status, and they both documented a high number of open requests. The Times is following up with these agencies to better understand why so many requests remain open. 
+
+
+The following counties said they did not have responsive data:
 - The Kern County Sheriff's Office responded to say they received 1,358 TROs in 2025 but did not have a breakdown of status for each request. Anyone interested in pursuing further could try requesting individual records for each request rather than a grouped status summary. 
 - The Riverside County Sheriff's Office said they do not have a method to filter through the calls for service to provide the status of each request and also cannot provide to total number of requests.

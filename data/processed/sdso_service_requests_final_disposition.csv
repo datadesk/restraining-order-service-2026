@@ -1,0 +1,19 @@
+final_category,final_disposition,requests,pct
+Attempt,Attempt - No Gate Access,27,0.8
+Attempt,Attempt - Bad Address,21,0.7
+Attempt,Attempt - Defendant Unknown to Resident/Business,15,0.5
+Attempt,Attempt - Business Closed,12,0.4
+Attempt,Attempt - Address Provided for Service Not Valid,10,0.3
+Attempt,"Attempt - Moved, No Address",10,0.3
+Cancelled,Cancelled - By Deputy,69,2.2
+Cancelled,Cancelled - By Office,8,0.3
+Served,Served - Personally,1472,46.2
+Served,Served - Personally (Sheriff's Office),291,9.1
+Served,Served - Personally (Parent/Guardian),3,0.1
+Served,Served - Sub-Serve (Residence),1,0.0
+Unsuccessful,Unsuccessful - Not Found,666,20.9
+Unsuccessful,Unsuccessful - Due Diligence Met,390,12.2
+Unsuccessful,Unsuccessful - Time Expired,104,3.3
+Unsuccessful,Unsuccessful - Bad Address,64,2.0
+Unsuccessful,Unsuccessful - Moved,12,0.4
+Unsuccessful,Unsuccessful - Other,9,0.3

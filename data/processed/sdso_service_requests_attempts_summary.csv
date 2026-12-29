@@ -1,0 +1,7 @@
+,address only,address only,split at outcomes,split at outcomes
+,requests,mean_attempts,requests,mean_attempts
+final_category,,,,
+Served,1078,1.7,1767,1.03
+Unsuccessful,1082,1.61,1245,1.41
+Cancelled,60,1.2,77,1.09
+Attempt,95,1.18,95,1.12
