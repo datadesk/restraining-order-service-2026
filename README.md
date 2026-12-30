@@ -32,7 +32,7 @@ The `analyze-lasd-service-requests.ipynb` notebook does some light cleaning of i
 
 ## Other counties
 
-The data and notebooks used for analysis of Orange County and San Diego County service requests are included. The Alameda County and Sacramento County Sheriff's Departments provided overall counts by status, and they both documented a high number of open requests. The Times is following up with these agencies to better understand why so many requests remain open. 
+Data and notebooks that can be used for analysis of Orange County and San Diego County service requests are also included. The Alameda County and Sacramento County Sheriff's Departments provided overall counts by status, and they both documented a high number of open requests. The Times is following up with these agencies to better understand why so many requests remain open. 
 
 
 The following counties said they did not have responsive data:
